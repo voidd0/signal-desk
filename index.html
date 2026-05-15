@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal Desk · web data unlocked</title>
+  <meta name="description" content="Signal Desk turns captured web evidence into a proof-linked outbound and partner scouting brief.">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="https://voiddo.com" aria-label="vøiddo">
+      <img src="https://voiddo.com/images/emblem-clean.png" alt="">
+      <span>signal desk</span>
+    </a>
+    <nav>
+      <a href="#desk">desk</a>
+      <a href="#brief">brief</a>
+      <a href="#proof">proof</a>
+      <a href="#next">next</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">web data unlocked · first slice</p>
+        <h1>the research desk that refuses to pretend the web was read when it was not.</h1>
+        <p class="lead">Signal Desk is a live-web research desk for outbound and partner scouting. This first slice is deterministic on purpose: fixture mode is fully explorable, live mode stays blocked until a real authenticated Bright Data run is captured and attached.</p>
+        <div class="cta-row">
+          <a class="button primary" href="#desk">open the desk</a>
+          <a class="button secondary" href="#next">integration blocker</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="signal state">
+        <div class="dial">
+          <span>proof coverage</span>
+          <strong id="proofScore">84</strong>
+        </div>
+        <div class="signal-grid">
+          <div><span>mode</span><b id="modeBadge">fixture</b></div>
+          <div><span>target</span><b id="targetBadge">northstarops.io</b></div>
+          <div><span>live fetch</span><b id="liveState">blocked</b></div>
+          <div><span>integration</span><b id="integrationBadge">not captured</b></div>
+        </div>
+        <p class="panel-note">Fixture mode ships today. Live mode does not unlock until there is a stored Bright Data request, response metadata, and captured proof map.</p>
+      </aside>
+    </section>
+
+    <section id="desk" class="workspace">
+      <div class="control-card">
+        <div class="section-head">
+          <p class="eyebrow">mode control</p>
+          <h2>fixture first, live second.</h2>
+        </div>
+        <div class="mode-switch" role="tablist" aria-label="signal desk modes">
+          <button id="fixtureBtn" class="mode-tab active" role="tab" aria-selected="true">fixture mode</button>
+          <button id="liveBtn" class="mode-tab" role="tab" aria-selected="false">live mode</button>
+        </div>
+        <div id="modeSummary" class="mode-summary"></div>
+        <div class="snapshot-box">
+          <p class="snapshot-label">captured target</p>
+          <pre id="payload"></pre>
+        </div>
+      </div>
+
+      <div class="brief-card" id="brief">
+        <div class="section-head">
+          <p class="eyebrow">research brief</p>
+          <h2>proof-backed outreach angle</h2>
+        </div>
+        <div id="briefBody" class="brief-body"></div>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="strip-card">
+        <span>vøiddo use</span>
+        <strong>outbound lead qualification</strong>
+      </div>
+      <div class="strip-card">
+        <span>first Bright Data path</span>
+        <strong>Web Scraper API</strong>
+      </div>
+      <div class="strip-card">
+        <span>why this path</span>
+        <strong>site-level proof before search-scale breadth</strong>
+      </div>
+    </section>
+
+    <section id="proof" class="evidence">
+      <div class="section-head">
+        <p class="eyebrow">evidence map</p>
+        <h2>every claim in the brief points back to a retrieval step.</h2>
+      </div>
+      <div id="evidenceGrid" class="evidence-grid"></div>
+    </section>
+
+    <section class="pipeline">
+      <div>
+        <p class="eyebrow">retrieval chain</p>
+        <h2>deterministic slice shape</h2>
+      </div>
+      <ol id="pipelineList" class="pipeline-list"></ol>
+    </section>
+
+    <section id="next" class="next-step">
+      <div class="section-head">
+        <p class="eyebrow">next integration move</p>
+        <h2>what unlocks the live claim</h2>
+      </div>
+      <div id="nextBody" class="next-body"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Built by vøiddo — a small studio shipping AI-flavoured products, free dev tools, Chrome extensions and weird browser games.</span>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

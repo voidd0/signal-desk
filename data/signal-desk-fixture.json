@@ -1,0 +1,110 @@
+{
+  "product": "signal_desk",
+  "mode": "fixture",
+  "target": {
+    "name": "Northstar Ops",
+    "website": "https://northstarops.io",
+    "sector": "fractional revops and GTM systems",
+    "why_in_demo": "representative of the SMB sites vøiddo already scouts for outbound and partner work"
+  },
+  "retrieval_chain": [
+    {
+      "step": "seed_target",
+      "status": "pass",
+      "detail": "accepted homepage URL and created a deterministic crawl envelope",
+      "proof": [
+        "seed_url=https://northstarops.io",
+        "crawl_scope=homepage,about,contact,case-studies"
+      ]
+    },
+    {
+      "step": "capture_pages",
+      "status": "pass",
+      "detail": "captured fixture snapshots for high-signal public pages",
+      "proof": [
+        "homepage snapshot stored",
+        "about snapshot stored",
+        "contact snapshot stored",
+        "case studies snapshot stored"
+      ]
+    },
+    {
+      "step": "extract_signals",
+      "status": "pass",
+      "detail": "normalized trust, contact, offer, and freshness signals into a compact dossier",
+      "proof": [
+        "contact_email present",
+        "cta mismatch detected",
+        "case-study freshness score=low"
+      ]
+    },
+    {
+      "step": "compose_brief",
+      "status": "pass",
+      "detail": "generated proof-linked outreach hooks with uncertainty labels",
+      "proof": [
+        "3 hooks drafted",
+        "2 risks flagged",
+        "all claims mapped to source snippets"
+      ]
+    },
+    {
+      "step": "bright_data_live_check",
+      "status": "blocked",
+      "detail": "no authenticated Bright Data request captured yet, so live mode stays blocked",
+      "proof": [
+        "request_log=missing",
+        "response_metadata=missing",
+        "proof_map_from_live_run=missing"
+      ]
+    }
+  ],
+  "dossier": {
+    "proof_score": 84,
+    "summary": "Northstar Ops positions itself as a hands-on revops shop for B2B teams, but its public proof is uneven. The site has direct contact paths and a clear service angle, yet several trust surfaces look stale enough to weaken outbound confidence.",
+    "outreach_angle": "Lead with a proof-first cleanup offer: update stale credibility surfaces, tighten CTA continuity, and turn the site into a stronger close-assist asset for demos and referrals.",
+    "personalization_hook": "Their headline pushes operational clarity, but the case-study area looks underpowered compared with the promise on the homepage. That gap is a strong, specific opening for a research-led outbound note.",
+    "trust_risks": [
+      "Primary CTA points to a generic contact form instead of a service-specific conversion route.",
+      "Latest visible case-study timestamp is older than the current service narrative, which weakens recency trust.",
+      "Partner logos appear without linked proof or context, which makes the social-proof band feel decorative."
+    ],
+    "opportunities": [
+      "Offer a compact proof refresh: case-study recap, CTA continuity repair, and contact-path cleanup.",
+      "Use the contact and about pages to tailor messaging toward founder-led GTM consultancies rather than generic SaaS.",
+      "Turn stale public proof into a before/after demo for future partner scouting."
+    ]
+  },
+  "evidence_map": [
+    {
+      "title": "homepage promise",
+      "url": "fixture://northstarops/homepage",
+      "snippet": "clearer pipeline decisions for lean B2B teams",
+      "claim": "The site sells clarity and operating discipline, so a research-led cleanup angle matches the brand."
+    },
+    {
+      "title": "contact route mismatch",
+      "url": "fixture://northstarops/contact",
+      "snippet": "book a chat",
+      "claim": "There is a live contact path, but it is generic rather than service-specific, which creates a CTA continuity gap."
+    },
+    {
+      "title": "stale proof surface",
+      "url": "fixture://northstarops/case-studies",
+      "snippet": "last updated: 2024",
+      "claim": "Public proof looks older than the current service pitch, creating a freshness risk for outbound trust."
+    },
+    {
+      "title": "about page role signal",
+      "url": "fixture://northstarops/about",
+      "snippet": "fractional revops systems for founder-led teams",
+      "claim": "The buyer profile is specific enough to support precise partner or outbound positioning."
+    }
+  ],
+  "bright_data_next_path": {
+    "product": "Web Scraper API",
+    "why": "Signal Desk needs site-level page capture, structured extraction, and reproducible proof from a known company URL before it needs search-breadth discovery. Web Scraper API is the most direct first step for homepage/about/contact/case-study capture with a tight evidence chain.",
+    "live_mode_blocker": "No authenticated Bright Data request/response pair has been captured in this repo yet.",
+    "next_trigger": "The moment Bright Data credits and credentials are active, run one authenticated scrape against a single company URL, store the request metadata plus extracted proof snippets, then unlock the live-mode badge and add a real demo screenshot before May 31, 2026."
+  }
+}
