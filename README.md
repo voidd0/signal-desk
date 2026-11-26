@@ -1,5 +1,9 @@
 # Signal Desk
 
+> **Archived.** This repository is our entry for the Web Data UNLOCKED hackathon on lablab.ai, May 25 to 31, 2026. The live demo links below no longer work, and the code is not maintained. It stays public as a record of what we built.
+>
+> What we work on now: data scrapers on the Apify Store ([voiddo.com/scrapers](https://voiddo.com/scrapers/?src=gh)), data to order ([voiddo.com/data](https://voiddo.com/data/?src=gh)) and small command line tools ([voiddo.com/packages](https://voiddo.com/packages/?src=gh)).
+
 **Web Data UNLOCKED Hackathon submission · lablab.ai · May 25–31, 2026**
 
 Live demo: [voiddo.com/devpost/web-data-unlocked/](https://voiddo.com/devpost/web-data-unlocked/)
